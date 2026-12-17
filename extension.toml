@@ -1,6 +1,6 @@
 id      = "make"
 name    = "Make"
-version = "0.1.0"
+version = "0.2.0"
 about   = "Make: coloring"
 mide    = "0.3.0"
 api     = 1
